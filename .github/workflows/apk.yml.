@@ -12,7 +12,7 @@ jobs:
       - name: Build
         shell: bash
         run: |
-          unzip -o Wildcube.zip
+          unzip -o "$(find . -iname 'wildcube*.zip' | head -n 1)"
           BASE=https://github.com/godotengine/godot/releases/download/4.3-stable
           wget -q $BASE/Godot_v4.3-stable_linux.x86_64.zip $BASE/Godot_v4.3-stable_export_templates.tpz
           unzip -q Godot_v4.3-stable_linux.x86_64.zip
